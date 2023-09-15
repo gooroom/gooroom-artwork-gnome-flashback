@@ -5,7 +5,7 @@ mimeapps.list /usr/share/gooroom-artwork-gnome-flashback/
 freedesktop.org.xml /usr/share/gooroom-artwork-gnome-flashback/
 50-metacity-navigation.xml /usr/share/gooroom-artwork-gnome-flashback/
 user-dirs.defaults /usr/share/gooroom-artwork-gnome-flashback/
-99_gooroom-greeter.conf /usr/share/gooroom-artwork-gnome-flashback/
+90_gooroom-greeter.conf /usr/share/gooroom-artwork-gnome-flashback/
 update-panel-layout.execute /etc/gooroom/adjustments/
 update-mimeapps.list.execute /etc/gooroom/adjustments/
 update-metacity-navigation.execute /etc/gooroom/adjustments/

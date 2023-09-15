@@ -1,15 +1,18 @@
 [org.gnome.desktop.background]
 show-desktop-icons=false
-picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_4.jpg'
+picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_5.jpg'
 picture-options='zoom'
 primary-color='#000000'
 secondary-color='#000000'
 
 [org.gnome.desktop.interface]
-gtk-theme='Flat-Remix-GTK-Blue-Darker'
-icon-theme='Gooroom-Numix-Circle'
+gtk-theme='Arc-Darker'
+icon-theme='Gooroom-Fluent-Dark'
 font-name='나눔고딕 11'
 document-font-name='나눔고딕 11'
+
+[org.gnome.desktop.peripherals.touchpad]
+tap-to-click=true
 
 [org.gnome.gnome-flashback]
 desktop=true
@@ -31,7 +34,7 @@ bg-color='rgba(0,0,0,0.7)'
 custom-bg-color=true
 
 [org.gnome.desktop.screensaver]
-picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_4.jpg'
+picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_5.jpg'
 picture-options='zoom'
 primary-color='#000000'
 secondary-color='#000000'

@@ -18,12 +18,12 @@
 # Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 #
 
-GOOROOM_GREETER_CONF=99_gooroom-greeter.conf
+GOOROOM_GREETER_CONF=90_gooroom-greeter.conf
 SOURCE_DIR=/usr/share/gooroom-artwork-gnome-flashback
 TARGET_DIR=/usr/share/lightdm/lightdm.conf.d
 
 #
-# - /usr/share/lightdm/lightdm.conf.d/99_gooroom-greeter.conf
+# - /usr/share/lightdm/lightdm.conf.d/90_gooroom-greeter.conf
 #
 if [ -e $SOURCE_DIR/$GOOROOM_GREETER_CONF ]; then
     cp $SOURCE_DIR/$GOOROOM_GREETER_CONF $TARGET_DIR
