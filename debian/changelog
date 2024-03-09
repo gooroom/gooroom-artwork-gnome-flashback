@@ -1,3 +1,10 @@
+gooroom-artwork-gnome-flashback (4.0.0+grm4u1) unstable; urgency=medium
+
+  [ cjheo ]
+  * [5a869676] Modified desktop settings for Gooroom 4.0
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 09 Mar 2024 18:36:06 +0900
+
 gooroom-artwork-gnome-flashback (0.4.4+grm3u1) unstable; urgency=medium
 
   [ boyeon.choi ]
