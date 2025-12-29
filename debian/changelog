@@ -1,3 +1,9 @@
+gooroom-artwork-gnome-flashback (5.0.0+grm5~alpha1) unstable; urgency=medium
+
+  * Rebuild for gooroom-5.0
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Mon, 29 Dec 2025 14:06:26 +0900
+
 gooroom-artwork-gnome-flashback (4.0.0+grm4u1) unstable; urgency=medium
 
   [ cjheo ]
