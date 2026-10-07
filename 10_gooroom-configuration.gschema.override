@@ -7,7 +7,7 @@ secondary-color='#000000'
 
 [org.gnome.desktop.interface]
 gtk-theme='Arc-Darker'
-icon-theme='Gooroom-Fluent-Dark'
+icon-theme='Gooroom-Candy'
 font-name='나눔고딕 11'
 document-font-name='나눔고딕 11'
 
