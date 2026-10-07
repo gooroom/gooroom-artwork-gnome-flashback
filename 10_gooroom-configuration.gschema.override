@@ -1,6 +1,6 @@
 [org.gnome.desktop.background]
 show-desktop-icons=false
-picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_5.jpg'
+picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_bg_51.png'
 picture-options='zoom'
 primary-color='#000000'
 secondary-color='#000000'
@@ -34,7 +34,7 @@ bg-color='rgba(0,0,0,0.7)'
 custom-bg-color=true
 
 [org.gnome.desktop.screensaver]
-picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_theme_bg_5.jpg'
+picture-uri='file:///usr/share/backgrounds/gooroom/gooroom_bg_51.png'
 picture-options='zoom'
 primary-color='#000000'
 secondary-color='#000000'

@@ -16,6 +16,7 @@ Depends: libglib2.0-bin,
          gooroom-dockbarx,
          gooroom-dockbarx-common,
          gooroom-dockbarx-dockx,
+         gooroom-artwork-common (>> 5.0.0+grm5u1),
 # simple-cdd
          libpam-mount,
          xdg-user-dirs
